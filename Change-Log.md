@@ -115,20 +115,20 @@ Requires OSX 10.7 or greater
 
 
 
-### [PlusKit 1.48](https://github.com/yourhead/pluskit/raw/v1.48/downloads/pluskit_1.48.dmg) Aug 21, 2008
+### [PlusKit 1.48](https://github.com/yourhead/pluskit/raw/v1.48/downloads/pluskit_1_48.dmg) Aug 21, 2008
  - Fixed problem importing pages that had folder names with underscores.
 
-### [PlusKit 1.46](https://github.com/yourhead/pluskit/raw/v1.46/downloads/pluskit_1.46.dmg) July 18, 2008
+### [PlusKit 1.46](https://github.com/yourhead/pluskit/raw/v1.46/downloads/pluskit_1_46.dmg) July 18, 2008
  - Improved importing of pages -- it now works more reliably even under extremely complicate scenarios.
 
 
-### [PlusKit 1.45](https://github.com/yourhead/pluskit/raw/v1.45/downloads/pluskit_1.45.dmg) July 7, 2008
+### [PlusKit 1.45](https://github.com/yourhead/pluskit/raw/v1.45/downloads/pluskit_1_45.dmg) July 7, 2008
  - Fixes a problem with `@gform` caused by a recent google update where the form values were not entered in the spreadsheet. The fix was done in a way that should be very robust even if google changes things again
 
-### [PlusKit 1.44](https://github.com/yourhead/pluskit/raw/v1.44/downloads/pluskit_1.44.dmg) June 25, 2008
+### [PlusKit 1.44](https://github.com/yourhead/pluskit/raw/v1.44/downloads/pluskit_1_44.dmg) June 25, 2008
  - Fixes a problem where some backups would fail to compress
  - Fixes a problem where the automatic lightbox triggers would not work with some alt titles.
 
 
-### [PlusKit 1.42](https://github.com/yourhead/pluskit/raw/v1.42/downloads/pluskit_1.42.dmg) June 4, 2008
+### [PlusKit 1.42](https://github.com/yourhead/pluskit/raw/v1.42/downloads/pluskit_1_42.dmg) June 4, 2008
  - Fixes a error "Collection was mutated while being enumerated"
