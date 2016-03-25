@@ -91,7 +91,7 @@ Requires OSX 10.7 or greater
  - Fixes to `@gform` -- Previously if you marked a form entry as required and it wasn't filled in gform would quietly swallow it. Now it complains and gives you a chance to re-enter (very nicely highliting the missing fields)
  - Moved the registration to the setup window as god intended it to be. Pluskit now requires at least RW 3.6
 
-### [PlusKit 1.54](https://github.com/yourhead/pluskit/raw/v1.50/downloads/PlusKit_1.54.dmg) 
+### [PlusKit 1.54](https://github.com/yourhead/pluskit/raw/v1.54/downloads/PlusKit_1.54.dmg) 
 
  - Fixes a problem with `@gdoc` after a google change.
 
@@ -99,7 +99,7 @@ Requires OSX 10.7 or greater
 
  - Provides a work around to the current `@gdoc` problem. Google is having a problem with how they serve up documents in some cases. Since it's still not fixed I decided to push out a work around. You'll need to re-publish any gdoc pages to have this take effect. There is a (small) chance this fix won't work for some non-english users, if you still set it let me know.
 
-### [PlusKit 1.52](https://github.com/yourhead/pluskit/raw/v1.50/downloads/PlusKit_1.52.dmg) 
+### [PlusKit 1.52](https://github.com/yourhead/pluskit/raw/v1.52/downloads/PlusKit_1.52.dmg) 
 
  - Fixed a problem where preview of @gdoc and friends wouldn't preview correctly if the page was multiple levels down in RapidWeaver 4.1. (This only effected preview mode so if you weren't seeing any problems or don't use the google doc type functions you can safely ignore this update.)
 
